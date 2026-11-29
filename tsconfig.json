@@ -11,5 +11,5 @@
     "moduleResolution": "nodenext",
     "types": ["node", "mocha"]
   },
-  "include": ["./src", "./test", "./native"]
+  "include": ["src/", "test/", "native/"]
 }

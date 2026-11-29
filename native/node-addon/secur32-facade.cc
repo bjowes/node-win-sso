@@ -123,7 +123,9 @@ void Secur32Facade::FreeContextHandle(struct _SecHandle* ctxHandle, Napi::Env* e
 
 unsigned long Secur32Facade::GetDefaultFlags(std::string securityPackageName) {
   if (securityPackageName == "Negotiate" || securityPackageName == "Kerberos") {
-    return ISC_REQ_MUTUAL_AUTH | ISC_REQ_SEQUENCE_DETECT;
+    return ISC_REQ_MUTUAL_AUTH | ISC_REQ_SEQUENCE_DETECT | ISC_REQ_RELAY_DETECT;
+  } else if (securityPackageName == "NTLM") {
+    return ISC_REQ_SEQUENCE_DETECT | ISC_REQ_RELAY_DETECT;
   }
   return 0;
 }
