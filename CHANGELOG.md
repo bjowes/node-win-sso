@@ -3,7 +3,7 @@
 ## 2.0 - released 2026-11-15
 
 * BREAKING - Modernized to ESM module
-* BREAKING - Requires NodeJs >= 22.18  
+* BREAKING - Requires NodeJs >= 22.22.2
 * Use native typescript
 * fix: bound the channel bindings application data copy (thanks @MinhyukHong)
 * Dependency bump
